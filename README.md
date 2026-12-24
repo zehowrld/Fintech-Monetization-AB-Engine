@@ -69,4 +69,4 @@ streamlit run src/app.py
 2.  **Unbiased Sampling:** Engineered a vectorized ingestion layer to ensure random assignment across groups.
 3.  **Financial Integrity:** Integrated a Revenue Audit to catch "Revenue Dilution" where conversion rises but total bank deposits fall.
 
-**Architected by: [Hitesh Negi]**
+**Architected by: Hitesh Negi**
